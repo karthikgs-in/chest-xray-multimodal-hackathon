@@ -13,8 +13,6 @@
 Develop an automated diagnostic system to detect and classify chest diseases (Class 0 and Class 1) using **chest X-ray images** and **basic medical records**.  
 The challenge required combining **structured data (CSV)** and **unstructured image data** to achieve the highest possible validation accuracy and generalization.
 
-> Both Class 0 and Class 1 correspond to disease conditions. Class 0 should not be interpreted as “No disease”.
-
 ---
 
 ## 🧩 Dataset
