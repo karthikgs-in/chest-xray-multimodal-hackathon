@@ -41,8 +41,9 @@ The challenge required combining **structured data (CSV)** and **unstructured im
   - Dense(192, ReLU, L2) → Dropout(0.4) → Dense(32, ReLU, L2).
 
 ### 3. **Fusion and Output**
-- Concatenated outputs of [CheXNet](models/CheXNet2.hdf5) and MLP.  
+- Concatenated outputs of [CheXNet](https://www.kaggle.com/code/smolboi96/recreatingchexnet?select=CheXNet2.hdf5) and MLP.  
 - Added fusion layers: Dense(256) → Dense(96) → Dense(2, Softmax).
+
 [Best trained model](https://drive.google.com/file/d/1uZhuEtTJTJ1HT_kKh29s3ziV5qTX_dKP/view?usp=sharing) (~548MB)
 ---
 
