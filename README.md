@@ -5,6 +5,7 @@
 **Event Dates:** July 25–28, 2024  
 **Organizer:** ImpactAnalytics  
 **Track:** Chest Disease Prediction using Structured and Unstructured Data  
+🏅 **Recognition:** Featured by *Great Learning* on [LinkedIn ↗](https://www.linkedin.com/feed/update/urn:li:activity:7234823273421619200) for top performance and innovation.
 
 ---
 
